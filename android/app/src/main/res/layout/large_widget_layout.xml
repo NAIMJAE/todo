@@ -1,0 +1,446 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/large_widget_layout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="300dp"
+    android:orientation="vertical"
+    android:background="#80FFFFFF"
+    android:paddingVertical="4dp">
+
+    <!-- 오늘 일정 -->
+    <LinearLayout
+        android:id="@+id/task_box_1"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:orientation="horizontal"
+        android:layout_weight="1"
+        android:gravity="center_vertical">
+
+        <!-- 날짜 -->
+        <LinearLayout
+            android:id="@+id/task_date_1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:paddingHorizontal="10dp"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <TextView
+                android:id="@+id/today"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:text="오늘"
+                android:textSize="13sp"
+                android:textColor="#000000"
+                android:gravity="center"
+                android:lineSpacingExtra="2dp"/>
+
+            <TextView
+                android:id="@+id/today_date"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:textSize="12sp"
+                android:textColor="#000000"
+                android:gravity="center"
+                android:lineSpacingExtra="2dp"/>
+        </LinearLayout>
+
+        <!-- 일정 -->
+        <LinearLayout
+            android:id="@+id/task_item_1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="3"
+            android:orientation="vertical"
+            android:gravity="center_vertical">
+
+            <LinearLayout
+                android:id="@+id/today_box1"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingVertical="1dp">
+
+                <ImageView
+                    android:id="@+id/today_event11_color"
+                    android:layout_width="4dp"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/line_0xff27c47d"
+                    android:contentDescription="@null"
+                    android:layout_marginEnd="8dp" />
+
+                <TextView
+                    android:id="@+id/today_event11"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="일정 없음"
+                    android:textSize="11sp"
+                    android:textColor="#000000"
+                    android:gravity="start|center_vertical"
+                    android:lineSpacingExtra="2dp"
+                    android:maxLines="2"
+                    android:ellipsize="end"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/today_box2"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingVertical="1dp">
+
+                <ImageView
+                    android:id="@+id/today_event12_color"
+                    android:layout_width="4dp"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/line_0xff27c47d"
+                    android:contentDescription="@null"
+                    android:layout_marginEnd="8dp" />
+
+                <TextView
+                    android:id="@+id/today_event12"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="일정 없음"
+                    android:textSize="11sp"
+                    android:textColor="#000000"
+                    android:gravity="start|center_vertical"
+                    android:lineSpacingExtra="2dp"
+                    android:maxLines="2"
+                    android:ellipsize="end"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/today_box3"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingVertical="1dp">
+
+                <ImageView
+                    android:id="@+id/today_event13_color"
+                    android:layout_width="4dp"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/line_0xff27c47d"
+                    android:contentDescription="@null"
+                    android:layout_marginEnd="8dp" />
+
+                <TextView
+                    android:id="@+id/today_event13"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="일정 없음"
+                    android:textSize="11sp"
+                    android:textColor="#000000"
+                    android:gravity="start|center_vertical"
+                    android:lineSpacingExtra="2dp"
+                    android:maxLines="2"
+                    android:ellipsize="end"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- 내일 일정 -->
+    <LinearLayout
+        android:id="@+id/task_box_2"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="@drawable/box_background"
+        android:orientation="horizontal"
+        android:layout_weight="1"
+        android:gravity="center_vertical">
+
+        <!-- 날짜 -->
+        <LinearLayout
+            android:id="@+id/task_date_2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:paddingHorizontal="10dp"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <TextView
+                android:id="@+id/tomorrow"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:text="내일"
+                android:textSize="13sp"
+                android:textColor="#000000"
+                android:gravity="center"
+                android:lineSpacingExtra="2dp"/>
+
+            <TextView
+                android:id="@+id/tomorrow_date"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:textSize="12sp"
+                android:textColor="#000000"
+                android:gravity="center"
+                android:lineSpacingExtra="2dp"/>
+        </LinearLayout>
+
+        <!-- 일정 -->
+        <LinearLayout
+            android:id="@+id/tomorrow_item_2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="3"
+            android:orientation="vertical"
+            android:gravity="center_vertical">
+
+            <LinearLayout
+                android:id="@+id/tomorrow_box1"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingVertical="1dp">
+
+                <ImageView
+                    android:id="@+id/tomorrow_event11_color"
+                    android:layout_width="4dp"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/line_0xff27c47d"
+                    android:contentDescription="@null"
+                    android:layout_marginEnd="8dp" />
+
+                <TextView
+                    android:id="@+id/tomorrow_event11"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="일정 없음"
+                    android:textSize="11sp"
+                    android:textColor="#000000"
+                    android:gravity="start|center_vertical"
+                    android:lineSpacingExtra="2dp"
+                    android:maxLines="2"
+                    android:ellipsize="end"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/tomorrow_box2"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingVertical="1dp">
+
+                <ImageView
+                    android:id="@+id/tomorrow_event12_color"
+                    android:layout_width="4dp"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/line_0xff27c47d"
+                    android:contentDescription="@null"
+                    android:layout_marginEnd="8dp" />
+
+                <TextView
+                    android:id="@+id/tomorrow_event12"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="일정 없음"
+                    android:textSize="11sp"
+                    android:textColor="#000000"
+                    android:gravity="start|center_vertical"
+                    android:lineSpacingExtra="2dp"
+                    android:maxLines="2"
+                    android:ellipsize="end"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/tomorrow_box3"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingVertical="1dp">
+
+                <ImageView
+                    android:id="@+id/tomorrow_event13_color"
+                    android:layout_width="4dp"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/line_0xff27c47d"
+                    android:contentDescription="@null"
+                    android:layout_marginEnd="8dp" />
+
+                <TextView
+                    android:id="@+id/tomorrow_event13"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="일정 없음"
+                    android:textSize="11sp"
+                    android:textColor="#000000"
+                    android:gravity="start|center_vertical"
+                    android:lineSpacingExtra="2dp"
+                    android:maxLines="2"
+                    android:ellipsize="end"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- 모레 일정 -->
+    <LinearLayout
+        android:id="@+id/task_box_3"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:orientation="horizontal"
+        android:layout_weight="1"
+        android:gravity="center_vertical">
+
+        <!-- 날짜 -->
+        <LinearLayout
+            android:id="@+id/task_date_3"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:paddingHorizontal="10dp"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <TextView
+                android:id="@+id/after_tomorrow"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:text="모레"
+                android:textSize="13sp"
+                android:textColor="#000000"
+                android:gravity="center"
+                android:lineSpacingExtra="2dp"/>
+
+            <TextView
+                android:id="@+id/afterTomorrow_date"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:textSize="12sp"
+                android:textColor="#000000"
+                android:gravity="center"
+                android:lineSpacingExtra="2dp"/>
+        </LinearLayout>
+
+        <!-- 일정 -->
+        <LinearLayout
+            android:id="@+id/task_item_3"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="3"
+            android:orientation="vertical"
+            android:gravity="center_vertical">
+
+            <LinearLayout
+                android:id="@+id/afterTomorrow_box1"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingVertical="1dp">
+
+                <ImageView
+                    android:id="@+id/afterTomorrow_event11_color"
+                    android:layout_width="4dp"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/line_0xff27c47d"
+                    android:contentDescription="@null"
+                    android:layout_marginEnd="8dp" />
+
+                <TextView
+                    android:id="@+id/afterTomorrow_event11"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="일정 없음"
+                    android:textSize="11sp"
+                    android:textColor="#000000"
+                    android:gravity="start|center_vertical"
+                    android:lineSpacingExtra="2dp"
+                    android:maxLines="2"
+                    android:ellipsize="end"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/afterTomorrow_box2"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingVertical="1dp">
+
+                <ImageView
+                    android:id="@+id/afterTomorrow_event12_color"
+                    android:layout_width="4dp"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/line_0xff27c47d"
+                    android:contentDescription="@null"
+                    android:layout_marginEnd="8dp" />
+
+                <TextView
+                    android:id="@+id/afterTomorrow_event12"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="일정 없음"
+                    android:textSize="11sp"
+                    android:textColor="#000000"
+                    android:gravity="start|center_vertical"
+                    android:lineSpacingExtra="2dp"
+                    android:maxLines="2"
+                    android:ellipsize="end"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/afterTomorrow_box3"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingVertical="1dp">
+
+                <ImageView
+                    android:id="@+id/afterTomorrow_event13_color"
+                    android:layout_width="4dp"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/line_0xff27c47d"
+                    android:contentDescription="@null"
+                    android:layout_marginEnd="8dp" />
+
+                <TextView
+                    android:id="@+id/afterTomorrow_event13"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="일정 없음"
+                    android:textSize="11sp"
+                    android:textColor="#000000"
+                    android:gravity="start|center_vertical"
+                    android:lineSpacingExtra="2dp"
+                    android:maxLines="2"
+                    android:ellipsize="end"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
